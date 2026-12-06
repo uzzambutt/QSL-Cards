@@ -27,3 +27,4 @@ location: MM71dl/p
 | 14 | Voice of Korea | - | 2026-03-29 | AM | Email QSL | ![View](SRC/Screenshot_2026-07-28-11-16-40-191_com.android.chrome-edit.jpg)
 | 15 | Del Radioclub Querétaro | NA0ISS | 2026-10-02 | SSTV | Diploma | ![View](SRC/Diploma_ISS_AP0013SWL.png)
 | 16 | ARISS Series 33 | RS0ISS | 2026-10-02 | SSTV | Diploma | ![View](SRC/ARISS_Award_33_AP0013SWL.png) |
+| 17 | AMSAT-EA UNNE-1B | SO-131 | 2026-12-06 | FSK-200bps | eQSL | ![View](SRC/UNNE-1B.jpeg) |
