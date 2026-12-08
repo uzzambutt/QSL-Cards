@@ -27,3 +27,5 @@ location: MM71dl
 | 15 | Del Radioclub Querétaro | NA0ISS | 2026-10-02 | SSTV | Diploma | ![View](SRC/Diploma_ISS_AP0013SWL.png)
 | 16 | ARISS Series 33 | RS0ISS | 2026-10-02 | SSTV | Diploma | ![View](SRC/ARISS_Award_33_AP0013SWL.png) |
 | 17 | AMSAT-EA UNNE-1B | SO-131 | 2026-12-06 | FSK-200bps | eQSL | ![View](SRC/UNNE-1B.jpeg) |
+| 18 | ARICA-2 | - | 2026-05-23 | CW | eQSL | ![View](SRC/ARICA2_eQSL_AP0013SWL_2026-05-23_19_50_31.jpg) |
+| 19 | ARICA-2 | - | 2026-05-23 | CW | eQSL | ![View](SRC/ARICA2_eQSL_AP0013SWL_2026-05-23_20_05_41.jpg) |
