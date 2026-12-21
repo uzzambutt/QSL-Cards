@@ -29,6 +29,6 @@ location: MM71dl
 | 17 | AMSAT-EA UNNE-1B | SO-131 | 2026-12-06 | FSK-200bps | eQSL | ![View](SRC/UNNE-1B.jpeg) |
 | 18 | ARICA-2 | - | 2026-05-23 | CW | eQSL | ![View](SRC/ARICA2_eQSL_AP0013SWL_2026-05-23_19_50_31.jpg) |
 | 19 | ARICA-2 | - | 2026-05-23 | CW | eQSL | ![View](SRC/ARICA2_eQSL_AP0013SWL_2026-05-23_20_05_41.jpg) |
-| 20 | CroCube | 9A0CC | 2026-05-20 | CW | eQSL | ![View]() |
-| 21 | CroCube | 9A0CC | 2026-05-20 | Data | eQSL | ![View]() |
-| 22 | CroCube | 9A0CC | 2026-05-20 | Data | eQSL | ![View]() |
+| 20 | CroCube | 9A0CC | 2026-05-20 | CW | eQSL | ![View](SRC/Screenshot_2026-12-11-00-34-07-669_com.google.android.apps.nbu.files-edit.jpg) |
+| 21 | CroCube | 9A0CC | 2026-05-20 | Data | eQSL | ![View](SRC/Screenshot_2026-12-11-00-33-54-825_com.google.android.apps.nbu.files-edit.jpg) |
+| 22 | CroCube | 9A0CC | 2026-05-20 | Data | eQSL | ![View](SRC/Screenshot_2026-12-11-00-33-28-841_com.google.android.apps.nbu.files-edit.jpg) |
